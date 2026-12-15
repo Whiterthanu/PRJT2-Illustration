@@ -1,3 +1,5 @@
+<h1>Synopsis</h1>
+<h4>Les thèmes de mon film tourneront généralement autour d'événements mystérieux, de personnages uniques, de certains éléments d'horreur et de traumatismes. Le personnage principal serait celui qui vit le traumatisme tandis que les autres le regardent, incapables d'aider. Les événements mystérieux se produisent dans le monde dans lequel il a été soudainement téléporté. Il y aurait toutes sortes de personnages uniques, allant jusqu'à des demi-humains et d'autres races.</h4>
 <h1>Moodboard</h1>
 <img src="./abdallah-adam_moodboard.png" alt="Moodboard">
 <h1>Générique 1</h1>
